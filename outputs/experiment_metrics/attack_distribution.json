@@ -1,0 +1,43 @@
+{
+  "distribution": {
+    "Benign": 1046,
+    "Bot": 7
+  },
+  "latest_alerts": [
+    {
+      "time": "12:05:41",
+      "type": "Bot",
+      "target": "Port 443"
+    },
+    {
+      "time": "12:05:25",
+      "type": "Bot",
+      "target": "Port 443"
+    },
+    {
+      "time": "12:03:55",
+      "type": "Bot",
+      "target": "Port 443"
+    },
+    {
+      "time": "12:02:55",
+      "type": "Bot",
+      "target": "Port 443"
+    },
+    {
+      "time": "12:02:34",
+      "type": "Bot",
+      "target": "Port 443"
+    },
+    {
+      "time": "12:02:20",
+      "type": "Bot",
+      "target": "Port 443"
+    },
+    {
+      "time": "12:02:06",
+      "type": "Bot",
+      "target": "Port 443"
+    }
+  ]
+}
